@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository."
+title: "AI-Based CAN Bus Intrusion Detection for Autonomous Vehicle Networks"
+type: software
+authors:
+  - family-names: "GPR"
+    given-names: "Pravesh"
+version: 1.0.0
+date-released: 2026-07-05
+license: MIT

@@ -1,0 +1,13 @@
+services:
+  can-ids-api:
+    build: .
+    environment:
+      MODEL_DIR: /app/artifacts/demo
+      API_KEY: ${API_KEY:-}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
